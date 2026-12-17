@@ -395,7 +395,7 @@ function datasets (cb) {
         util.log(`datasets(): dataset value for ${res[i].id} found in initial hash. Will select it.`)
       }
       list.push({
-        label: res[i].id || res[i].title,
+        label: res[i].title || res[i].id,
         value: res[i].id,
         selected: window.HAPIUI.qsInitial.dataset === res[i].id
       })

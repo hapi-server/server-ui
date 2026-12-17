@@ -469,6 +469,7 @@ function dropdowns (funs, wrapper, i) {
             } else {
               label = ''
             }
+
             if (title === label) {
               title = ''
             }
